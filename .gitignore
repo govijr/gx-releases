@@ -1,0 +1,5 @@
+# Downloads only: ignore everything else, so source code can't be added by accident.
+# Attach installers to GitHub Releases instead of committing them.
+*
+!.gitignore
+!README.md
